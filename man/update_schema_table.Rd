@@ -8,7 +8,7 @@ update_schema_table(
   dbname,
   db_table_name,
   input_data_version,
-  project_path = file.path("~", "OneDrive", "OneDrive - University of Leeds",
+  project_path = file.path("~", "OneDrive - University of Leeds",
     "Fellowship 1960-2015 PFU database research"),
   input_data_path = file.path(project_path, "Input Data", "CL-PFU Data",
     input_data_version),

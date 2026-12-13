@@ -740,7 +740,6 @@ update_schema_table <- function(dbname,
                                 input_data_version,
                                 # Path information
                                 project_path = file.path("~",
-                                                         "OneDrive",
                                                          "OneDrive - University of Leeds",
                                                          "Fellowship 1960-2015 PFU database research"),
 
